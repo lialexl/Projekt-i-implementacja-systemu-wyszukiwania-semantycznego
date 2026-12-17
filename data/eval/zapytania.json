@@ -1,0 +1,11 @@
+[
+  {"zapytanie": "wilk", "grupa": "dokładne słowa", "trafne": []},
+  {"zapytanie": "niedźwiedź brunatny", "grupa": "dokładne słowa", "trafne": []},
+  {"zapytanie": "wilków", "grupa": "odmiana", "trafne": []},
+  {"zapytanie": "kotów", "grupa": "odmiana", "trafne": []},
+  {"zapytanie": "zwierzę, które zimuje w gawrze", "grupa": "opis", "trafne": []},
+  {"zapytanie": "ptak, który nie potrafi latać", "grupa": "opis", "trafne": []},
+  {"zapytanie": "ssaki drapieżne", "grupa": "kategoria", "trafne": []},
+  {"zapytanie": "ptaki drapieżne", "grupa": "kategoria", "trafne": []},
+  {"zapytanie": "gady", "grupa": "kategoria", "trafne": []}
+]

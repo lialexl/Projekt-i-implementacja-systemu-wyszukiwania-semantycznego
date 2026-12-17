@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+.env
+data/eval/wyniki.csv
+data/taxonomy/przypisania_brakujace.csv

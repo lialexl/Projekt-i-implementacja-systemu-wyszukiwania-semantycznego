@@ -1,0 +1,15 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: zwierzeta-db
+    environment:
+      POSTGRES_USER: projekt
+      POSTGRES_PASSWORD: projekt
+      POSTGRES_DB: zwierzeta
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+volumes:
+  pgdata:

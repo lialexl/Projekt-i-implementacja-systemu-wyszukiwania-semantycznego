@@ -1,0 +1,44 @@
+nazwa,ranga,rodzic
+Zwierzęta,królestwo,
+Kręgowce,podtyp,Zwierzęta
+Bezkręgowce,grupa,Zwierzęta
+Ssaki,gromada,Kręgowce
+Ptaki,gromada,Kręgowce
+Gady,gromada,Kręgowce
+Płazy,gromada,Kręgowce
+Ryby,grupa,Kręgowce
+Drapieżne,rząd,Ssaki
+Psowate,rodzina,Drapieżne
+Kotowate,rodzina,Drapieżne
+Niedźwiedziowate,rodzina,Drapieżne
+Łasicowate,rodzina,Drapieżne
+Fokowate,rodzina,Drapieżne
+Parzystokopytne,rząd,Ssaki
+Jeleniowate,rodzina,Parzystokopytne
+Wołowate,rodzina,Parzystokopytne
+Świniowate,rodzina,Parzystokopytne
+Nieparzystokopytne,rząd,Ssaki
+Gryzonie,rząd,Ssaki
+Zajęczaki,rząd,Ssaki
+Nietoperze,rząd,Ssaki
+Naczelne,rząd,Ssaki
+Walenie,rząd,Ssaki
+Trąbowce,rząd,Ssaki
+Owadożerne,rząd,Ssaki
+Ptaki drapieżne,grupa,Ptaki
+Sowy,rząd,Ptaki
+Wróblowe,rząd,Ptaki
+Ptaki wodne,grupa,Ptaki
+Ptaki nielotne,grupa,Ptaki
+Węże,rząd,Gady
+Jaszczurki,rząd,Gady
+Żółwie,rząd,Gady
+Krokodyle,rząd,Gady
+Żaby,rząd,Płazy
+Płazy ogoniaste,rząd,Płazy
+Ryby kostnoszkieletowe,grupa,Ryby
+Ryby chrzęstnoszkieletowe,grupa,Ryby
+Owady,gromada,Bezkręgowce
+Pajęczaki,gromada,Bezkręgowce
+Mięczaki,typ,Bezkręgowce
+Skorupiaki,podtyp,Bezkręgowce
